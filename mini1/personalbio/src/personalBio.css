@@ -1,0 +1,21 @@
+.bio-card {
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  background-color: #f4f4f4;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.bio-card h2 {
+  color: #2c3e50;
+}
+
+.bio-card h3 {
+  color: #16a085;
+}
+
+.bio-card p {
+  font-style: italic;
+}

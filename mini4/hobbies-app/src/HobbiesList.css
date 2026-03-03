@@ -1,0 +1,22 @@
+.hobbies-container {
+  font-family: Arial, sans-serif;
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 2px solid #4caf50;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.hobbies-list {
+  list-style-type: square;
+  padding-left: 20px;
+  text-align: left;
+}
+
+.hobby-item {
+  margin: 5px 0;
+  font-size: 18px;
+  color: #333;
+}
